@@ -1,0 +1,22 @@
+# DTM Team 13 — Python dependencies
+#
+# PyTorch CPU build comes from the dedicated index below.
+# To install everything:
+#     pip install -r requirements.txt
+#
+# After your first successful install, you can lock exact versions with:
+#     pip freeze > requirements.lock.txt
+# and commit that alongside this file.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch
+torchvision
+
+mlflow
+scikit-learn
+matplotlib
+numpy
+pandas
+pillow
+jupyter

@@ -1,0 +1,58 @@
+# DTM Team 13 — files NOT to commit
+# ---------------------------------------------------------------
+# Rule of thumb: code, configs, and small reference assets go in;
+# environments, datasets, model weights, and run logs stay out.
+
+# --- Python virtual environment --------------------------------
+.venv/
+venv/
+env/
+
+# --- Python bytecode / caches ----------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Dataset (MVTec AD pill, ~262 MB) --------------------------
+# We do NOT commit data. Everyone downloads it locally.
+pill/
+data/
+
+# --- MLflow tracking (regenerated per machine) -----------------
+mlruns/
+mlflow.db
+mlartifacts/
+
+# --- Model weights / generated outputs -------------------------
+outputs/models/*.pth
+outputs/models/*.pt
+outputs/figures/*.png
+# (we *do* want outputs/ folders themselves to exist, see Step 2)
+
+# --- Node (used by the slide-deck builder in paper/) -----------
+node_modules/
+package-lock.json
+
+# --- Editor / OS junk ------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Secrets (just in case) ------------------------------------
+.env
+*.key
+*.pem
+
+# --- Local-only working files (kept out of public repo) --------
+CLAUDE.md
+PRE_SUBMISSION_CHECKLIST.md
+paper/Team13_Project_Guide.docx
+paper/build_project_guide.js
+paper/dropout_analysis.md
+paper/lr_analysis.md
+paper/batch_analysis.md
+paper/optimizer_analysis.md
